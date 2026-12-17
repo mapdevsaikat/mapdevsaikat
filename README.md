@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Saikat!
 - 👀 I’m interested in use of Python in Remote Sensing & GIS field.
 - 🌱 I’m currently learning Python for Web Applications.
-- Projects: [TheAquaPorter](http://theaquaporter.com/) | [ResQcall](https://mapdevsaikat.github.io/ResQcall/)
+- 0-1 Product Development: [QuantaRoute](https://quantaroute.com) | [TheAquaPorter](https://theaquaporter.com/)
 - 📫 How to reach me ... saikat.geo@gmail.com
 - [maiti21](https://github.com/maiti21) is my previous GitHub account.
 
